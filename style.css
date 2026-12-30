@@ -121,7 +121,7 @@ img {
   margin-top: -100px;
   padding: 250px 0;
 
-  background-image: url('./images/welcom-bg.png');
+  background-image: url('./images/welcom-bg.webp');
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -308,16 +308,16 @@ img {
 }
 
 .card-queen {
-  background-image: url('./images/product-section-1.png');
+  background-image: url('./images/product-section-1.webp');
 }
 .card-hut {
-  background-image: url('./images/product-section-2.png');
+  background-image: url('./images/product-section-2.webp');
 }
 .card-king {
-  background-image: url('./images/product-section-3.png');
+  background-image: url('./images/product-section-3.webp');
 }
 .card-papa {
-  background-image: url('./images/product-section-4.png');
+  background-image: url('./images/product-section-4.webp');
 }
 
 
